@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Photography</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f8f8f8;
+      color: #333;
+    }
+    header {
+      background: #000;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: #222;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      padding: 1rem;
+    }
+    nav a:hover {
+      background: #444;
+    }
+    .hero {
+      background: url('your-hero-image.jpg') no-repeat center center/cover;
+      height: 60vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 2rem;
+      text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+    }
+    section {
+      padding: 2rem;
+      max-width: 1000px;
+      margin: auto;
+    }
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1rem;
+    }
+    .gallery img {
+      width: 100%;
+      height: auto;
+      border-radius: 5px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+    }
+    .gallery img:hover {
+      transform: scale(1.05);
+    }
+    footer {
+      background: #000;
+      color: white;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Isaac Wooller Photography</h1>
+  </header>
+  
+  <nav>
+    <a href="#portfolio">Portfolio</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  
+  <div class="hero">
+    <p>Capturing landscapes, skies, and moments in light</p>
+  </div>
+  
+  <section id="portfolio">
+    <h2>Portfolio</h2>
+    <h3>Sunrise</h3>
+    <div class="gallery">
+      <img src="sunrise1.jpg" alt="Sunrise photo">
+      <img src="sunrise2.jpg" alt="Sunrise photo">
+    </div>
+    <h3>Sunset</h3>
+    <div class="gallery">
+      <img src="sunset1.jpg" alt="Sunset photo">
+      <img src="sunset2.jpg" alt="Sunset photo">
+    </div>
+    <h3>Astro</h3>
+    <div class="gallery">
+      <img src="astro1.jpg" alt="Astro photo">
+      <img src="astro2.jpg" alt="Astro photo">
+    </div>
+  </section>
+  
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+      Hi, I’m Isaac. I’m a photographer passionate about landscapes and the night sky. 
+      I love capturing the quiet beauty of sunrises, sunsets, and stars, and sharing the 
+      sense of wonder they bring. My photography is based on the Central Coast but 
+      inspired by everywhere light meets land.
+    </p>
+  </section>
+  
+  <section id="contact">
+    <h2>Contact</h2>
+    <form>
+      <label>Name</label><br>
+      <input type="text" name="name" required><br><br>
+      <label>Email</label><br>
+      <input type="email" name="email" required><br><br>
+      <label>Message</label><br>
+      <textarea name="message" rows="5" required></textarea><br><br>
+      <button type="submit">Send</button>
+    </form>
+  </section>
+  
+  <footer>
+    <p>&copy; 2025 Isaac Wooller Photography</p>
+  </footer>
+</body>
+</html>
